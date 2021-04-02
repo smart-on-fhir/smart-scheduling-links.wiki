@@ -61,8 +61,8 @@ End-to-end testing for COVID-19 Immunization appointment discovery!
 
 2. When a new Slot Publishers registers, add their bulk-publish URL to your set. For a quick and dirty way to fetch a list of slot publishers, you can:
 
-```sh
-curl -G \
+```bash
+$ curl -G \
  --data-urlencode "tq=select E where C = 'Slot Publisher'" \
  --data-urlencode "tqx=out:csv" \
  --data-urlencode "sheet=Participants" \
