@@ -44,7 +44,7 @@ End-to-end testing for COVID-19 Immunization appointment discovery!
 3. Ensure that your HTTP server does not break in the presence of `If-None-Match` or `If-Modified-Since` headers (ignoring them is OK)
 
 4. Bonus points for Slot Publishers with
-  * State extensions manifest files  (`.output.extension.state` populated)
+  * State extensions populated in manifest files  (`.output.extension.state` populated)
   * Schedules that describe specific vaccine products
   * Tailored responses to `If-None-Match` or `If-Modified-Since` headers
   * Booking Links that embed details about the slot, for a warm hand-off
