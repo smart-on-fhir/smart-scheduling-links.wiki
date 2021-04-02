@@ -24,7 +24,7 @@ End-to-end testing for COVID-19 Immunization appointment discovery!
   * Automated validation tools
 
 ## Getting Started
-0. Read the [Scheduling Links Spec](https://github.com/smart-on-fhir/smart-scheduling-links/blob/master/specification.md)
+0. Read the [SMART Scheduling Links Spec](https://github.com/smart-on-fhir/smart-scheduling-links/blob/master/specification.md)
 1. Fill out [Sign-Up Sheet](https://docs.google.com/spreadsheets/d/1Fh0zwCjKYh4D-Mp1k5uxzINh6GG0yI1ezko49VaJV2c/edit#gid=0) by 5p ET on April 9
 2. Say hi [on Zulip](https://chat.fhir.org/#narrow/stream/281612-smart.2Fscheduling-links)
 3. Proceed with "Testing Plan" (below)
