@@ -63,7 +63,7 @@ End-to-end testing for COVID-19 Immunization appointment discovery!
 
 ```bash
 $ curl -G \
- --data-urlencode "tq=select E where C = 'Slot Publisher'" \
+ --data-urlencode "tq=select E where B = 'Slot Publisher'" \
  --data-urlencode "tqx=out:csv" \
  --data-urlencode "sheet=Participants" \
  --data-urlencode "range=A2:E" \
